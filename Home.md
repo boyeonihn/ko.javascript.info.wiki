@@ -1,6 +1,6 @@
 # 번역 모범 사례
 
-[링크](https://github.com/javascript-tutorial/ko.javascript.info/wiki/%EB%B2%88%EC%97%AD-%EB%AA%A8%EB%B2%94-%EC%82%AC%EB%A1%80)
+[링크](https://github.com/boyeonihn/ko.javascript.info/wiki/%EB%B2%88%EC%97%AD-%EB%AA%A8%EB%B2%94-%EC%82%AC%EB%A1%80)
 
 # 로컬 서버 세팅하기
 
